@@ -1,0 +1,7 @@
+SELECT COUNT(columna) FROM tabla;/*cUENTA LO QUE TIENE EN LOS PARENTESIS Y PARA TODO SE USA EL * DENTRO*/
+
+SELECT SUM(columna) FROM tabla;
+
+
+
+SELECT AVG(columna) FROM tabla;
